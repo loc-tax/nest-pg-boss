@@ -57,7 +57,7 @@
     "@nestjs/testing": "12.6.3",
     "@opentelemetry/api": "1.10.0",
     "@opentelemetry/sdk-trace-node": "2.12.0",
-    "@swc/core": "1.16.31",
+    "@swc/core": "1.16.32",
     "@testcontainers/postgresql": "12.2.3",
     "@types/node": "26.6.12",
     "oxlint": "1.95.0",
